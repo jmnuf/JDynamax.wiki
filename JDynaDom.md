@@ -1,4 +1,4 @@
-# JDynaDom
+## Description
 This is the base class that, in theory, adapts to any or most DOM Elements.
 ## Methods:
 ### html
@@ -22,9 +22,13 @@ This is the base class that, in theory, adapts to any or most DOM Elements.
 ### eliminate
 * Destroy the current element, removing it from the page
 ### css
-* 
+#### Takes 0-2 arguments
+* If nothing is passed then it returns the current style property of the element (empty string if it doesn't have it)
+* If only the property name is passed then it returns the value of the css property under the style property
+* If both the property name and value are passed (in that order), then it sets the value of that css property under style to the given value
 ### id
-* Set the element's id
+* If no arguments are passed then it returns the element's id if it has any
+* Sets the element's id if a value is passed
 ### class
 * Toggle a class or classes of the element
 ### hasClass
